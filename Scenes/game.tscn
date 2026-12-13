@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bxvtx0j4f1oye"]
+
+[ext_resource type="Script" uid="uid://71vklg1yivsr" path="res://Scenes/game.gd" id="1_ebmjs"]
+
+[sub_resource type="AudioStreamMicrophone" id="AudioStreamMicrophone_2poj3"]
+
+[node name="Game" type="Node2D" unique_id=698862580]
+script = ExtResource("1_ebmjs")
+
+[node name="Mic" type="AudioStreamPlayer" parent="." unique_id=549958068]
+stream = SubResource("AudioStreamMicrophone_2poj3")
+autoplay = true
+bus = &"Input"
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1524831561]
+offset_right = 1920.2162
+offset_bottom = 1082.0
+show_percentage = false
